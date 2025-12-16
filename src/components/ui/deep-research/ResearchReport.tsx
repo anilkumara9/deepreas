@@ -20,7 +20,14 @@ const ResearchReport = () => {
   const { report, isCompleted, isLoading, topic } = useDeepResearchStore();
 
   const handleMarkdownDownload = () => {
-    const content = report.split("<report>")[1].split("</report>")[0];
+    if (!report) return;
+    
+    const reportParts = report.split("<report>");
+    if (reportParts.length < 2) return;
+    
+    const content = reportParts[1].split("</report>")[0];
+    if (!content) return;
+    
     const blob = new Blob([content], { type: "text/markdown" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");

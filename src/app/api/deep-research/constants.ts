@@ -7,9 +7,9 @@ export const RETRY_DELAY_MS = 1000; // It is the delay in milliseconds between r
 
 // Model names
 export const MODELS = {
-  PLANNING: "openai/gpt-4o",
-  EXTRACTION: "openai/gpt-4o-mini",
-  ANALYSIS: "openai/gpt-4o",
-  REPORT: "google/gemini-2.0-flash-thinking-exp:free"
+  PLANNING: "deepseek/deepseek-chat-v3.1:free",
+  EXTRACTION: "z-ai/glm-4.5-air:free",
+  ANALYSIS: "moonshotai/kimi-k2:free",
+  REPORT: "z-ai/glm-4.5-air:free"
   // REPORT: "anthropic/claude-3.7-sonnet:thinking",
 }; 
